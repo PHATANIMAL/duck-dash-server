@@ -1,0 +1,14 @@
+# Duck Dash online server (Colyseus lobby + relay). Free web service; WebSockets supported. Sleeps after 15 idle minutes.
+services:
+  - type: web
+    name: duck-dash-server
+    runtime: node
+    plan: free
+    region: virginia
+    buildCommand: npm ci --omit=dev
+    startCommand: node index.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
