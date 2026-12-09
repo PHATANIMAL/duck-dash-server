@@ -1,0 +1,17 @@
+{
+  "name": "duck-dash-server",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Duck Dash online rooms: Colyseus 0.16 lobby + relay (host-authoritative race sim)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node index.js", "test": "node test/smoke.mjs" },
+  "dependencies": {
+    "@colyseus/core": "~0.16.26",
+    "@colyseus/schema": "^3.0.0",
+    "@colyseus/ws-transport": "~0.16.5"
+  },
+  "devDependencies": {
+    "colyseus.js": "~0.16.22"
+  }
+}
